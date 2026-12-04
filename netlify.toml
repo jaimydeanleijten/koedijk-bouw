@@ -7,6 +7,6 @@
     X-Robots-Tag = "noindex, nofollow"
 
 [[headers]]
-  for = "/rijschool-servaas-nieuwe-website.mp4"
+  for = "/koedijk-bouw-nieuwe-website.mp4"
   [headers.values]
     Access-Control-Allow-Origin = "*"
